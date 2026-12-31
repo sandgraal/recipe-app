@@ -916,6 +916,7 @@ const CUISINE_ES: Record<string, string> = {
   'chinese': 'China', 'thai': 'Tailandesa', 'japanese': 'Japonesa',
   'vietnamese': 'Vietnamita', 'colombian': 'Colombiana', 'nicaraguan': 'Nicaragüense',
   'french': 'Francesa', 'indian': 'India', 'filipino': 'Filipina',
+  'lao': 'Laosiana', 'indonesian': 'Indonesia',
   'middle eastern': 'Medio Oriente', 'mediterranean': 'Mediterránea',
   'brazilian': 'Brasileña', 'west african': 'Africana Occidental', 'global': 'Global',
 };
