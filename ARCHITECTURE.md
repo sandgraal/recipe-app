@@ -109,6 +109,7 @@ UI strings live in one dictionary (`src/lib/i18n.ts`) keyed by a `TranslationKey
 - **Personal features** are per-device via `localStorage` hooks (`useFavorites`, `useRecentlyViewed`, `useCookNotes`, `useUnitSystem`, plus ingredient check-off), synced across components/tabs with custom events. No account required.
 - **PWA** — `src/app/manifest.json` + a hand-authored service worker (`public/sw.js`) with an offline fallback (`public/offline.html`). Cook mode holds a **screen wake lock** (`useWakeLock`).
 - **Images** — stored in Supabase Storage; `sharp` + `thumbhash` produce a `blurDataURL` from the `image_thumbhash` column so cards paint a blur placeholder with no layout shift.
+- **Share cards**: each `opengraph-image.tsx` (home, meals list, meal, recipe) draws the same design through `src/lib/ogCard.tsx`. `src/lib/ogPhotos.ts` converts every photo to JPEG first, because `next/og` silently draws nothing for webp. Cards are served as JPEG to stay under WhatsApp's 600 KB preview limit.
 
 ## Where things live
 
