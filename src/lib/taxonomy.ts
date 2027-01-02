@@ -34,7 +34,8 @@ export type DietaryFlag = (typeof DIETARY_FLAGS)[number];
 export const SUGGESTED_REGIONS = [
   'Costa Rica', 'Caribbean', 'Mexico', 'Nicaragua', 'Colombia', 'Peru', 'Brazil',
   'United States', 'Italy', 'Spain', 'France', 'Mediterranean', 'Middle East',
-  'India', 'China', 'Korea', 'Japan', 'Thailand', 'Vietnam', 'Philippines', 'West Africa',
+  'India', 'China', 'Korea', 'Japan', 'Thailand', 'Vietnam', 'Laos', 'Philippines',
+  'Indonesia', 'West Africa',
 ] as const;
 
 // ── Spanish labels (lowercased keys; single source of truth) ──────────────────
@@ -51,6 +52,7 @@ export const REGION_ES: Record<string, string> = {
   italy: 'Italia', spain: 'España', france: 'Francia', mediterranean: 'Mediterráneo',
   'middle east': 'Medio Oriente', india: 'India', china: 'China', korea: 'Corea',
   japan: 'Japón', thailand: 'Tailandia', vietnam: 'Vietnam', philippines: 'Filipinas',
+  laos: 'Laos', indonesia: 'Indonesia',
   'west africa': 'África Occidental',
 };
 
@@ -104,7 +106,8 @@ const CUISINE_TO_REGION: Record<string, string> = {
   italian: 'Italy', mexican: 'Mexico', peruvian: 'Peru', spanish: 'Spain',
   american: 'United States', korean: 'Korea', chinese: 'China', thai: 'Thailand',
   japanese: 'Japan', vietnamese: 'Vietnam', colombian: 'Colombia', nicaraguan: 'Nicaragua',
-  french: 'France', indian: 'India', filipino: 'Philippines', 'middle eastern': 'Middle East',
+  french: 'France', indian: 'India', filipino: 'Philippines', lao: 'Laos',
+  indonesian: 'Indonesia', 'middle eastern': 'Middle East',
   mediterranean: 'Mediterranean', brazilian: 'Brazil', 'west african': 'West Africa',
 };
 

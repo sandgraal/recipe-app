@@ -45,6 +45,8 @@ describe('deriveCategory', () => {
 describe('deriveRegion', () => {
   it('splits region out of cuisine at country level', () => {
     expect(deriveRegion('Costa Rican')).toBe('Costa Rica');
+    expect(deriveRegion('Lao')).toBe('Laos');
+    expect(deriveRegion('Indonesian')).toBe('Indonesia');
     expect(deriveRegion('Costa Rican (Caribbean)')).toBe('Costa Rica');
     expect(deriveRegion('Costa Rican (Chinese)')).toBe('Costa Rica');
     expect(deriveRegion('Italian')).toBe('Italy');
